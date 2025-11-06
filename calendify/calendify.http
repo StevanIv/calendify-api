@@ -1,0 +1,6 @@
+@calendify_HostAddress = http://localhost:5033
+
+GET {{calendify_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
